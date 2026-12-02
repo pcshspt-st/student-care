@@ -130,6 +130,7 @@
   .oi a{flex:none;min-height:40px;padding:0 12px;border-radius:10px;border:1px solid #C9D2DC;display:flex;align-items:center;font-size:13px;font-weight:600;text-decoration:none}
   .oempty{padding:24px 0;text-align:center;color:var(--mut);font-size:14px}
   .ft{margin:18px 0 8px;text-align:center;font-size:12px;color:var(--mut)}
+  .vc{margin-top:0}
   /* แบบฟอร์มแจ้งปัญหา */
   .ov{position:fixed;inset:0;background:rgba(27,36,51,.45);display:flex;align-items:flex-end;justify-content:center;z-index:10}
   @media(min-width:600px){.ov{align-items:center}}
@@ -164,6 +165,7 @@
   <div id="foot" class="foot"></div>
   <section id="steps" class="steps" hidden aria-labelledby="stepsT"></section>
   <p id="ft" class="ft"></p>
+  <p id="vc" class="ft vc" hidden></p>
 </main>
 
 <div id="ov" class="ov" hidden>
@@ -426,6 +428,14 @@ function showLoading(){
   $('hd').innerHTML = '<h1>ระบบดูแลช่วยเหลือผู้เรียน</h1><p>กำลังโหลด…</p>';
   $('grid').innerHTML = [0,1,2,3].map(function(){ return '<div class="tile off" aria-hidden="true" style="min-height:112px"></div>' }).join('');
 }
+/** ยอดผู้เข้าชมท้ายหน้า (ไม่เก็บลงแคช จะได้เห็นตัวเลขล่าสุดเสมอ) */
+function showVisits(v){
+  var el = $('vc');
+  if (!v || !v.total) { el.hidden = true; return }
+  var f = function(n){ return Number(n).toLocaleString('th-TH') };
+  el.textContent = 'ผู้เข้าชมวันนี้ ' + f(v.today) + ' ครั้ง · ทั้งหมด ' + f(v.total) + ' ครั้ง';
+  el.hidden = false;
+}
 function load(){
   var cached = null;
   try { cached = JSON.parse(localStorage.getItem('pt_data') || 'null') } catch(e){}
@@ -434,6 +444,7 @@ function load(){
     .then(function(r){ return r.json() })
     .then(function(data){
       if (!data || !data.systems) throw new Error('bad');
+      showVisits(data.visits); delete data.visits;
       var changed = JSON.stringify(data) !== JSON.stringify(D);
       D = data; lsSet('pt_data', JSON.stringify(data));
       if (changed) render();
