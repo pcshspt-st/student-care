@@ -197,6 +197,86 @@
     .tile{padding:14px;min-height:124px}
     .tile .nm{font-size:16px}
   }
+  /* ===== ธีม DD-CARE: สายรุ้งสดใส (แบบ A) — ทับธีมป๊อปแคนดี้ด้านบน ===== */
+  :root{--ink:#0B2A4A;--pri:#0B4F8A;--mut:#4A5878;--line:#DCEBF5;--bg:#F4FBFF;--soft:#EAF6FD;
+    --pink:#FF8FB8;--pink2:#FF6FA3;--yel:#FFD84D;--lime:#B8EB5C;--sky:#6ED3FF;--coral:#FFB066;--lilac:#C9A7FF;--mint:#7EE2C4;
+    --bd:0 solid transparent;--sh:0 8px 24px rgba(11,42,74,.10)}
+  a{color:#0B4F8A}
+  .hd{padding:0}
+  .hdbox{max-width:none;margin:0;background:#3FB8F2;border:0;border-radius:0 0 36px 36px;box-shadow:none;padding:34px max(24px,calc((100% - 880px)/2)) 50px}
+  .hdbox .dot{border:0}
+  .hdbox .d1{width:220px;height:220px;background:var(--yel);left:-70px;right:auto;top:-90px}
+  .hdbox .d2{width:90px;height:90px;border-radius:50%;background:var(--pink);left:auto;right:32%;top:20px;bottom:auto;transform:none}
+  .hdbox::after{content:'';position:absolute;width:140px;height:140px;border-radius:50%;background:var(--mint);right:-40px;bottom:-60px;pointer-events:none}
+  .hd .school{background:transparent;border:0;padding:0;font-size:15px;color:#0B2A4A}
+  .hd h1{font-size:40px;color:#0B2A4A}
+  .hd p{color:#0B2A4A}
+  .badge-dd{border:0;border-radius:999px;transform:none;padding:4px 16px}
+  .beta{border:0;border-radius:999px;background:#fff;color:#B23A6F}
+  .mascot{z-index:1}
+  .mascot .say{border:0;border-radius:20px 20px 4px 20px;color:#0B4F8A}
+  .mring{background:rgba(255,255,255,.35);border:0}
+  .main{margin-top:-26px;position:relative}
+  .notice{position:relative;background:#fff;border:0;box-shadow:var(--sh);border-radius:20px;padding-left:54px}
+  .notice::before{content:'!';position:absolute;left:14px;top:12px;width:28px;height:28px;border-radius:50%;background:var(--yel);display:flex;align-items:center;justify-content:center;font-weight:700}
+  .tile.c-sdq{background:#A8E6CF}
+  .tile{border-radius:26px;box-shadow:var(--sh)}
+  .tile:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(11,42,74,.16)}
+  .tile:active{transform:translateY(0);box-shadow:var(--sh)}
+  .tile:focus-visible{outline:3px solid #0B4F8A}
+  .tile.off{border:3px dashed #B9D3E6;box-shadow:none}
+  .ic{border-radius:20px}
+  .tile.off .ic{background:var(--soft);border:0}
+  .tag{border:0;background:rgba(255,255,255,.85);border-radius:999px}
+  .tag.test,.tag.soon{background:#FFF6CC;color:#8A4A12}
+  .btn{border:2px solid var(--line)}
+  .btn.p{background:var(--sky);border-color:var(--sky);box-shadow:0 4px 12px rgba(11,42,74,.15)}
+  .btn.p:hover{background:#4FC6F5}
+  .btn.o:hover{background:var(--soft)}
+  .btn[disabled]{background:#E3EAF0;color:#6B7890}
+  .sbtn{border:0;background:#E3F4FD}
+  .sbtn:hover{background:#CDEBFB}
+  .shrow input{background:var(--soft)}
+  .tlh{color:#0B4F8A;font-weight:500}
+  .tg{border:0;box-shadow:var(--sh);border-radius:26px;border-top:10px solid #3FB8F2}
+  .tg:nth-child(even){border-top-color:var(--pink)}
+  .tg h3{border:0;background:transparent;padding:0;font-weight:500}
+  .tg:nth-child(even) h3{background:transparent}
+  .ti{border-top:1px solid var(--line)}
+  .obtn{border:0;background:var(--soft)}
+  .obtn:hover{background:#DCEFFB}
+  .obtn[disabled]{border:2px dashed var(--line)}
+  .steps{background:#fff;color:var(--ink);box-shadow:var(--sh)}
+  .steps h2{color:#0B4F8A;font-weight:500}
+  .steps .hint{color:var(--mut)}
+  .sbt{border:3px solid transparent}
+  .sbt:nth-child(5n+1){background:var(--yel)}
+  .sbt:nth-child(5n+2){background:var(--mint)}
+  .sbt:nth-child(5n+3){background:#FF9EC4}
+  .sbt:nth-child(5n+4){background:#9CC8FF}
+  .sbt:nth-child(5n+5){background:var(--coral)}
+  .sbt .n{background:#fff;color:var(--ink)}
+  .sbt[aria-selected="true"]{border-color:#0B2A4A}
+  .sbt:focus-visible{outline:3px solid #0B4F8A}
+  .sdet{background:#FFF6CC}
+  .snav button{border:0;background:var(--sky)}
+  .fbtn{box-shadow:var(--sh)}
+  .fbtn.w{background:#FF7A2F;color:#1D1206}
+  .fbtn.n{border:3px solid #3FB8F2}
+  .fbtn:active{transform:translateY(2px);box-shadow:var(--sh)}
+  .ordh .x,.ordf select,.ordf input,.oi a{border:2px solid var(--line)}
+  .oi{border-top:1px solid var(--line)}
+  .ov{background:rgba(11,42,74,.45)}
+  .sheet{border:0}
+  @media(min-width:600px){.sheet{border:0;box-shadow:0 20px 50px rgba(11,42,74,.25)}}
+  .fld input,.fld select,.fld textarea{border:2px solid var(--line);border-radius:14px}
+  .chips span{border:2px solid var(--line)}
+  .chips input:checked+span{background:var(--sky);border-color:var(--sky)}
+  @media(max-width:560px){
+    .hdbox{padding:24px 16px 44px}
+    .hd h1{font-size:28px}
+    .hdbox .d1{width:150px;height:150px}
+  }
 </style>
 </head>
 <body>
@@ -208,16 +288,16 @@
       <div class="say">สวัสดีค่ะ คุณครู!</div>
       <div class="mring">
         <svg viewBox="0 0 190 200" role="img" aria-label="น้อง DD-CARE ตัวการ์ตูนประจำระบบ">
-          <path d="M20 88 L95 22 L170 88 Z" fill="#FF8A3D" stroke="#1A1033" stroke-width="6" stroke-linejoin="round"/>
-          <rect x="128" y="34" width="20" height="34" rx="4" fill="#FFD23F" stroke="#1A1033" stroke-width="6"/>
-          <rect x="36" y="80" width="118" height="104" rx="22" fill="#fff" stroke="#1A1033" stroke-width="6"/>
-          <circle cx="72" cy="116" r="8" fill="#1A1033"/><circle cx="118" cy="116" r="8" fill="#1A1033"/>
+          <path d="M20 88 L95 22 L170 88 Z" fill="#FF8A3D" stroke="#0B2A4A" stroke-width="6" stroke-linejoin="round"/>
+          <rect x="128" y="34" width="20" height="34" rx="4" fill="#FFD23F" stroke="#0B2A4A" stroke-width="6"/>
+          <rect x="36" y="80" width="118" height="104" rx="22" fill="#fff" stroke="#0B2A4A" stroke-width="6"/>
+          <circle cx="72" cy="116" r="8" fill="#0B2A4A"/><circle cx="118" cy="116" r="8" fill="#0B2A4A"/>
           <circle cx="74" cy="113" r="2.4" fill="#fff"/><circle cx="120" cy="113" r="2.4" fill="#fff"/>
           <ellipse cx="58" cy="133" rx="9" ry="6" fill="#FF5C8A"/><ellipse cx="132" cy="133" rx="9" ry="6" fill="#FF5C8A"/>
-          <path d="M83 130 Q95 144 107 130" fill="none" stroke="#1A1033" stroke-width="6" stroke-linecap="round"/>
+          <path d="M83 130 Q95 144 107 130" fill="none" stroke="#0B2A4A" stroke-width="6" stroke-linecap="round"/>
           <path d="M95 172 C80 160 76 150 84 146 C89 143 94 146 95 150 C96 146 101 143 106 146 C114 150 110 160 95 172 Z" fill="#FF3D6E"/>
-          <rect x="160" y="152" width="26" height="36" rx="5" fill="#C6F35A" stroke="#1A1033" stroke-width="5"/>
-          <path d="M154 140 C170 140 178 150 176 162" fill="none" stroke="#1A1033" stroke-width="6" stroke-linecap="round"/>
+          <rect x="160" y="152" width="26" height="36" rx="5" fill="#C6F35A" stroke="#0B2A4A" stroke-width="5"/>
+          <path d="M154 140 C170 140 178 150 176 162" fill="none" stroke="#0B2A4A" stroke-width="6" stroke-linecap="round"/>
         </svg>
       </div>
     </div>
@@ -256,7 +336,7 @@
 <div id="ordOv" class="ov" hidden>
   <div class="sheet ordp" role="dialog" aria-modal="true" aria-labelledby="ordT">
     <div class="ordh"><div style="flex:1"><h2 id="ordT">คำสั่งในการทำงาน</h2><div class="ordc" id="ordG"></div></div>
-      <button type="button" class="x" id="ordClose" aria-label="ปิด"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1A1033" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+      <button type="button" class="x" id="ordClose" aria-label="ปิด"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0B2A4A" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
     <div class="ordf"><label class="sr" for="ordY">ปีการศึกษา</label><select id="ordY"></select>
       <label class="sr" for="ordQ">ค้นหาคำสั่ง</label><input id="ordQ" type="search" placeholder="ค้นหาเรื่อง / เลขที่"></div>
     <div class="ordc" id="ordC" aria-live="polite"></div>
@@ -269,7 +349,7 @@
 /* ===== ตั้งค่า: ลิงก์ Web app ของ Apps Script (Portal) ===== */
 var API = 'https://script.google.com/macros/s/AKfycbyCIsE8z24fkqi8TOEZUZxYQzbLpgqKByi8u0z-WrmUB1gY4CiguftG1S0OEKhQ1CON/exec';
 var D = null;
-var INK = '#1A1033';
+var INK = '#0B2A4A';
 var $ = function(id){ return document.getElementById(id) };
 function esc(s){ return String(s == null ? '' : s).replace(/[&<>"']/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c] }) }
 function lsGet(k){ try { return localStorage.getItem(k) || '' } catch(e){ return '' } }
